@@ -1,0 +1,2 @@
+# India-s-Current-Economic-Growth-A-Comparative-Study-With-Developed-and-Developing-Nations
+An exploratory data analysis project comparing India's economic growth with developed and developing countries (1997–2022) using four key indicators: GDP, Foreign Direct Investment (FDI), Foreign Exchange Reserves, and Per Capita Income. Includes data cleaning, statistical analysis, country-wise comparisons, and visualizations using Python.
